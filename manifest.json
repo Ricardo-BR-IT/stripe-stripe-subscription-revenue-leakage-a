@@ -1,0 +1,28 @@
+{
+  "slug": "stripe-stripe-subscription-revenue-leakage-a",
+  "name": "Stripe Subscription Revenue Leakage Auditor",
+  "platform": "stripe",
+  "niche": "Stripe App Marketplace • Subscription Financial Operations",
+  "pitch_summary": "Automates the identification of revenue leakage caused by misaligned proration logic and subscription billing cycles by reconciling Stripe Subscription schedules against actual invoice line items. It detects discrepancies between expected recurring revenue and actual billed amounts due to mid-cycle plan changes or trial-to-paid transition errors.",
+  "price_display": "$149/mo",
+  "actions": [
+    "audit_proration_discrepancies",
+    "reconcile_subscription_schedules",
+    "generate_leakage_report"
+  ],
+  "sample_payload": {
+    "subscription_id": "sub_1Nq8x2Lkd92kL29",
+    "billing_cycle_anchor": 1715856000,
+    "proration_behavior": "always_invoice",
+    "expected_mrr": 499.0,
+    "actual_billed_amount": 472.5,
+    "currency": "usd",
+    "check_trial_overlap": true
+  },
+  "scopes": [
+    "subscriptions:read",
+    "invoices:read",
+    "customers:read"
+  ],
+  "payment_url": "https://buy.stripe.com/8x200l1RL4pY3tWcEr9N00n"
+}
